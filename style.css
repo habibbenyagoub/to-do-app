@@ -1,0 +1,120 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&family=Jost:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/* font-family: "Roboto", sans-serif; */
+
+*{
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    text-decoration: none;
+    box-sizing: content-box;
+    padding:0;
+    margin:0;
+    position:relative;
+
+}
+body{
+    display:flex;
+    justify-content: center;
+    align-items: flex-end;
+    background-image: URL(https://apploye.com/blog/content/images/2022/12/productivity-improvement-strategies.png);
+    background-repeat: no-repeat;
+    background-size: cover; 
+
+/* i have confusion between using position: absolute and relative */
+}
+.todo{
+    border: solid 1px;
+    position:absolute;
+    top:350px;
+    width:30%;
+    height:5em;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap:0.0001%;
+    background-color: aliceblue;
+    border-radius: 25px;
+    left:600px;
+    /* bottom: 600px; */
+}
+.input{
+    border: solid 1px;
+    font-family:"Roboto", sans-serif ;
+    font-size:13px; 
+    height: 3em;
+    width:36em;
+    padding-left:1em;
+    border-radius: 3em;
+    opacity: 0.7;
+}
+.btn{
+    border: solid 1px;
+    padding:1em;
+    border-radius: 30%;
+    color: rgba(1, 117, 1, 0.753);
+    font-weight: 700;
+    opacity: 1.1;
+    cursor: pointer;
+    transition:scale 0.07s ease 0.1s;
+
+}
+
+.btn:hover{
+    transform:scale(1.09) ;
+}
+.btn:active{
+    transform:scale(1) ;
+    opacity:1.9;
+    color:rgba(4, 179, 4, 0.753) ;
+}
+.container{
+    position:absolute;
+    border: solid 1px;
+    width:50em;
+    height:600px; 
+    top:470px;
+    right:650px;
+    
+    
+}
+.test{
+    border: solid 1px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin:20px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    height:3em;
+}
+.test .text{
+    font-family:"Roboto", sans-serif;
+    font-size: 1.8rem;
+}
+.btnTick{
+    background-color: chartreuse;
+    border: solid 1px black;
+    font-size: 30px;
+    width: 30px;
+    color: aliceblue;
+    border-radius: 10px;
+    left:120px;
+    cursor: pointer;
+
+}
+.btnX{
+    background-color: rgb(255, 0, 0);
+    border: solid 1px black;
+    font-size: 30px;
+    width: 30px;
+    color: aliceblue;
+    border-radius: 10px;
+    cursor: pointer;
+ 
+
+
+}
+
+btnX:active {
+    transform: scale(1.5);
+}
